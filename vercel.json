@@ -60,11 +60,11 @@
   "rewrites": [
     {
       "source": "/lookbook",
-      "destination": "https://atelier-noir-lookbook.vercel.app/lookbook/"
+      "destination": "https://atelier-noir-lookbook-np9a.vercel.app/lookbook/"
     },
     {
       "source": "/lookbook/:path*",
-      "destination": "https://atelier-noir-lookbook.vercel.app/lookbook/:path*"
+      "destination": "https://atelier-noir-lookbook-np9a.vercel.app/lookbook/:path*"
     },
     {
       "source": "/",
