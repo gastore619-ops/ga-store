@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>G.A Store | ملابس رجالي وحريمي وأطفال – صيفي وشتوي</title>
+<meta name="description" content="G.A Store — معرض ملابس رجالي وحريمي وأطفال، صيفي وشتوي. اطلب أونلاين بالمقاس واللون واستلم لحد بيتك في كل المحافظات.">
+<meta name="theme-color" content="#0d0d0d">
+<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("ga_theme")||"dark";document.documentElement.dataset.theme=t;if(t==="light")document.querySelector('meta[name="theme-color"]').content="#ffffff"}catch(e){}</script>
+<!--SEO-->
+<link rel="canonical" href="__SITE_URL__/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="G.A Store">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="G.A Store | ملابس رجالي وحريمي وأطفال">
+<meta property="og:description" content="معرض ملابس رجالي وحريمي وأطفال، صيفي وشتوي. اطلب أونلاين واستلم لحد بيتك.">
+<meta property="og:url" content="__SITE_URL__/">
+<meta property="og:image" content="__SITE_URL__/icon-512x512.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ClothingStore","name":"G.A Store","url":"__SITE_URL__/","logo":"__SITE_URL__/icon-512x512.png","image":"__SITE_URL__/icon-512x512.png","areaServed":"EG","currenciesAccepted":"EGP"},{"@type":"WebSite","name":"G.A Store","url":"__SITE_URL__/","inLanguage":"ar"}]}</script>
+<!--/SEO-->
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="icon-192x192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="G.A Store">
+<link rel="preconnect" href="__SUPABASE_URL__" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { ink: 'rgb(var(--c-ink) / <alpha-value>)', soft: 'rgb(var(--c-soft) / <alpha-value>)', stone: 'rgb(var(--c-stone) / <alpha-value>)', line: 'rgb(var(--c-line) / <alpha-value>)' },
+  fontFamily: { sans: ['"IBM Plex Sans Arabic"', 'sans-serif'] }
+}}};
+</script>
+<style>
+  /* ===== Palette: ultra-dark streetwear (default) + optional light mode ===== */
+  :root { color-scheme:dark; --c-bg:13 13 13; --c-ink:255 255 255; --c-onink:13 13 13; --c-soft:18 18 18; --c-stone:136 136 136; --c-line:34 34 34;
+    --glass:rgba(0,0,0,.4); --glass-strong:rgba(13,13,13,.86); --glass-edge:rgba(255,255,255,.09); --glass-shadow:0 14px 44px rgba(0,0,0,.6);
+    --spring:cubic-bezier(.34,1.56,.64,1); --ease-out:cubic-bezier(.22,1,.36,1); }
+  html[data-theme="light"] { color-scheme:light; --c-bg:255 255 255; --c-ink:13 13 13; --c-onink:255 255 255; --c-soft:244 244 242; --c-stone:110 110 110; --c-line:229 229 226;
+    --glass:rgba(255,255,255,.62); --glass-strong:rgba(255,255,255,.92); --glass-edge:rgba(0,0,0,.08); --glass-shadow:0 14px 44px rgba(0,0,0,.14); }
+  /* ===== Base / smooth scrolling ===== */
+  html { background:rgb(var(--c-bg)); scroll-behavior:smooth; scroll-padding-top:104px; }
+  body { font-family:'IBM Plex Sans Arabic',sans-serif; color:rgb(var(--c-ink)); background:rgb(var(--c-bg)); min-height:100vh; -webkit-font-smoothing:antialiased; -webkit-tap-highlight-color:transparent; }
+  html .bg-white { background-color:rgb(var(--c-bg)); }
+  html .bg-white\/60 { background-color:rgb(var(--c-bg) / .6); }
+  html .border-white\/40 { border-color:rgb(var(--c-onink) / .4); }
+  html[data-theme="dark"] .bg-ink.text-white, html[data-theme="dark"] .bg-ink .text-white { color:rgb(var(--c-onink)); }
+  html[data-theme="dark"] .text-red-700 { color:#f87171; }
+  html[data-theme="dark"] .err { color:#f87171; }
+  html[data-theme="dark"] .fld.bad { border-color:#f87171; }
+  img[src*="logo"] { mix-blend-mode:multiply; }
+  html[data-theme="dark"] img[src*="logo"] { filter:invert(1); mix-blend-mode:screen; }
+  input, select, textarea { background:transparent; color:inherit; }
+  option { background:rgb(var(--c-bg)); color:rgb(var(--c-ink)); }
+  #splash { background:rgb(var(--c-bg)) !important; transition:opacity .5s; }
+  #reviews { content-visibility:auto; contain-intrinsic-size:auto 640px; }
+  /* ===== Glass (sticky header, drawer, sheets) — backdrop-blur-md ===== */
+  .glass-bar { background:var(--glass); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border-bottom:1px solid var(--glass-edge); }
+  .glass-strong, [id$="Modal"] > .bg-white, #cartDrawer { background:var(--glass-strong) !important; -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border:1px solid var(--glass-edge); box-shadow:var(--glass-shadow); }
+  [id$="Modal"] > .bg-white { border-radius:2px; }
+  #cartDrawer { border-radius:0; border-width:0 0 0 1px; }
+  #toast { border-radius:2px; box-shadow:var(--glass-shadow); }
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) { .glass-bar, .glass-strong, [id$="Modal"] > .bg-white, #cartDrawer { background:rgb(var(--c-bg)) !important; } }
+  .no-scrollbar { scrollbar-width:none; } .no-scrollbar::-webkit-scrollbar { display:none; }
+  /* ===== Marquee (kinetic top banner) ===== */
+  .marquee { overflow:hidden; white-space:nowrap; direction:ltr; background:rgb(var(--c-ink)); color:rgb(var(--c-onink)); font-size:11px; font-weight:700; letter-spacing:.24em; text-transform:uppercase; }
+  .marquee-track { display:flex; width:max-content; animation:marquee 34s linear infinite; will-change:transform; }
+  .marquee:hover .marquee-track { animation-play-state:paused; }
+  .marquee-group { display:flex; flex-shrink:0; }
+  .marquee-group span { padding:9px 0; } .marquee-group span::after { content:"\2726"; margin:0 1.7em; opacity:.55; }
+  @keyframes marquee { to { transform:translateX(-50%); } }
+  /* ===== Typography ===== */
+  .display { font-weight:700; text-transform:uppercase; letter-spacing:.05em; line-height:.92; }
+  .eyebrow { font-size:11px; font-weight:600; letter-spacing:.34em; text-transform:uppercase; color:rgb(var(--c-stone)); }
+  /* ===== Hero ===== */
+  .hero-default { background:radial-gradient(70% 55% at 18% 22%, rgb(var(--c-ink) / .08), transparent 62%), linear-gradient(180deg, rgb(var(--c-bg)), rgb(var(--c-soft))); }
+  .hero-grid { position:absolute; inset:0; opacity:.5; background-image:linear-gradient(rgb(var(--c-line)) 1px, transparent 1px), linear-gradient(90deg, rgb(var(--c-line)) 1px, transparent 1px); background-size:64px 64px; -webkit-mask-image:radial-gradient(70% 75% at 28% 42%, #000, transparent); mask-image:radial-gradient(70% 75% at 28% 42%, #000, transparent); }
+  .hero-title { font-size:clamp(3.6rem, 16vw, 10rem); }
+  .hero-line { opacity:0; transform:translateY(26px); animation:rise .9s var(--ease-out) forwards; animation-delay:calc(var(--i, 0) * 130ms + 120ms); }
+  @keyframes rise { to { opacity:1; transform:none; } }
+  .cta { display:inline-flex; align-items:center; gap:.7rem; padding:.95rem 1.7rem; border:1px solid currentColor; font-size:.78rem; font-weight:700; letter-spacing:.22em; text-transform:uppercase; transition:transform .45s var(--spring), background-color .2s, color .2s; }
+  .cta:hover { background:rgb(var(--c-ink)); color:rgb(var(--c-onink)); border-color:rgb(var(--c-ink)); }
+  .hero-over .cta:hover { background:#fff; color:#0d0d0d; border-color:#fff; }
+  /* ===== Scroll reveal (staggered) ===== */
+  html.js .reveal { opacity:0; transform:translateY(30px); transition:opacity .75s var(--ease-out), transform .75s var(--ease-out); transition-delay:var(--d, 0ms); }
+  html.js .reveal.in { opacity:1; transform:none; }
+  /* ===== Chips / tabs ===== */
+  .chip { padding:.45rem .95rem; font-size:.72rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; border:1px solid rgb(var(--c-line)); background:transparent; transition:border-color .2s, background-color .2s, color .2s; }
+  .chip:hover { border-color:rgb(var(--c-stone)); }
+  .chip:disabled { opacity:.4; text-decoration:line-through; cursor:not-allowed; }
+  .chip[aria-pressed="true"] { background:rgb(var(--c-ink)); color:rgb(var(--c-onink)); border-color:rgb(var(--c-ink)); }
+  .tab { border-bottom:2px solid transparent; color:rgb(var(--c-stone)); scroll-snap-align:center; font-size:.72rem; font-weight:700; letter-spacing:.2em; text-transform:uppercase; transition:color .2s, border-color .2s; }
+  .tab[aria-selected="true"] { color:rgb(var(--c-ink)); border-bottom-color:rgb(var(--c-ink)); }
+  .star { color:rgb(var(--c-line)); } .star.on { color:rgb(var(--c-ink)); }
+  #tabs { scroll-snap-type:x proximity; -webkit-overflow-scrolling:touch; }
+  :focus-visible { outline:2px solid rgb(var(--c-ink)); outline-offset:2px; }
+  /* ===== Product card ===== */
+  .card { background:rgb(var(--c-soft)); border:1px solid rgb(var(--c-line)); transition:border-color .3s; }
+  .card:hover { border-color:rgb(var(--c-stone) / .7); }
+  .card-media { position:relative; overflow:hidden; background:rgb(var(--c-soft)); }
+  .track { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; -webkit-overflow-scrolling:touch; overscroll-behavior-x:contain; }
+  .track::-webkit-scrollbar { display:none; }
+  .track > * { flex:0 0 100%; scroll-snap-align:center; }
+  .track img { user-select:none; -webkit-user-drag:none; }
+  /* Desktop hover: crossfade main photo -> fit/lifestyle photo with a subtle zoom (scale-105 / 500ms / ease-out). Touch devices keep the swipe slider. */
+  @media (hover:hover) and (pointer:fine) {
+    .card-media .track { display:grid; overflow:hidden; scroll-snap-type:none; }
+    .card-media .track > * { grid-area:1 / 1; flex:none; overflow:hidden; opacity:0; transition:opacity .5s ease-out; }
+    .card-media .track > *:first-child { opacity:1; }
+    .card-media .track img { transition:transform .5s ease-out; will-change:transform; }
+    .card:hover .card-media .track > *:nth-child(2) { opacity:1; }
+    .card:hover .card-media .track > *:nth-child(2) img, .card:hover .card-media .track > *:only-child img { transform:scale(1.05); }
+    .card-media [data-dot] { display:none; }
+  }
+  .dot { width:7px; height:7px; border-radius:99px; background:rgba(255,255,255,.75); box-shadow:0 0 0 1px rgba(0,0,0,.18); transition:all .3s ease-in-out; }
+  .dot[aria-current="true"] { width:20px; background:rgb(var(--c-ink)); }
+  .thumb { opacity:.5; transition:opacity .3s ease-in-out; } .thumb[aria-current="true"] { opacity:1; outline:1px solid rgb(var(--c-ink)); }
+  .sheet { opacity:0; visibility:hidden; transform:translateY(16px); transition:opacity .3s ease-in-out, transform .3s ease-in-out, visibility 0s linear .3s; }
+  .sheet.open { opacity:1; visibility:visible; transform:none; transition-delay:0s; }
+  .swap { transition:opacity .5s ease-in-out; }
+  /* ===== Slide-over cart drawer (right) + blur overlay ===== */
+  #cartOverlay { opacity:0; pointer-events:none; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); transition:opacity .35s ease-out; }
+  #cartOverlay.open { opacity:1; pointer-events:auto; }
+  .drawer { transform:translateX(104%); visibility:hidden; transition:transform .55s var(--ease-out), visibility 0s linear .55s; }
+  .drawer.open { transform:none; visibility:visible; transition-delay:0s; }
+  #cartBadge:not(.hidden) { display:flex; }
+  #cartBadge.pop { animation:pop .5s var(--spring); }
+  @keyframes pop { 0% { transform:scale(.4); } 100% { transform:scale(1); } }
+  /* ===== Spring buttons ===== */
+  #cartDrawer button, #checkoutModal button, #detail button, .cta, .btn-spring { transition:transform .4s var(--spring), background-color .2s, color .2s, opacity .2s, border-color .2s; touch-action:manipulation; }
+  #cartDrawer button:not(:disabled):active, #checkoutModal button:not(:disabled):active, #detail button:not(:disabled):active, .cta:active, .btn-spring:active { transform:scale(.94); }
+  .err { color:#b91c1c; font-size:.75rem; margin-top:.25rem; min-height:1rem; }
+  .fld.bad { border-color:#b91c1c; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior:auto; }
+    * { transition:none !important; }
+    .marquee-track { animation:none; } .hero-line { animation:none; opacity:1; transform:none; }
+    html.js .reveal { opacity:1; transform:none; }
+  }
+</style>
+</head>
+<body class="min-h-screen">
+
+<div id="splash" class="fixed inset-0 z-[70] flex items-center justify-center" style="background:#ffffff">
+  <img src="logo.jpg" alt="G.A Store" class="w-60 h-60 object-contain">
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <div class="marquee-group"><span>G.A STORE — EXCLUSIVE STREETWEAR DROP — LIMITED EDITION</span><span>G.A STORE — EXCLUSIVE STREETWEAR DROP — LIMITED EDITION</span><span>G.A STORE — EXCLUSIVE STREETWEAR DROP — LIMITED EDITION</span><span>G.A STORE — EXCLUSIVE STREETWEAR DROP — LIMITED EDITION</span></div>
+  <div class="marquee-group"><span>G.A STORE — EXCLUSIVE STREETWEAR DROP — LIMITED EDITION</span><span>G.A STORE — EXCLUSIVE STREETWEAR DROP — LIMITED EDITION</span><span>G.A STORE — EXCLUSIVE STREETWEAR DROP — LIMITED EDITION</span><span>G.A STORE — EXCLUSIVE STREETWEAR DROP — LIMITED EDITION</span></div>
+</div></div>
+
+<header class="sticky top-0 z-30 glass-bar" style="padding-top:env(safe-area-inset-top)">
+  <div dir="ltr" class="max-w-6xl mx-auto px-4 h-14 grid grid-cols-3 items-center">
+    <button id="searchBtn" aria-label="بحث" class="justify-self-start p-1">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <a href="#" aria-label="G.A Store" class="justify-self-center"><img src="logo-mark.png" alt="G.A Store" class="h-12 w-12 object-contain"></a>
+    <div class="justify-self-end flex items-center gap-2">
+      <button id="themeBtn" aria-label="تبديل الوضع الفاتح/الغامق" class="p-1"></button>
+      <button id="cartBtn" aria-label="عربة التسوق" class="relative p-1">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span id="cartBadge" class="hidden absolute -top-1 -right-1 bg-ink text-white text-[10px] min-w-[18px] h-[18px] rounded-full items-center justify-center px-1 font-medium">0</span>
+      </button>
+    <button id="adminLogin" aria-label="دخول الإدارة" class="p-1">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>
+    </button>
+    </div>
+  </div>
+  <div id="searchBar" class="hidden border-t border-line px-4"><input id="q" type="search" placeholder="ابحث عن منتج" class="w-full text-sm py-3 outline-none bg-transparent"></div>
+  <div class="border-b border-line">
+    <div id="tabs" role="tablist" class="max-w-6xl mx-auto px-4 flex gap-7 overflow-x-auto no-scrollbar text-sm"></div>
+  </div>
+</header>
+
+<section id="banner" class="relative overflow-hidden border-b border-line" aria-label="G.A Store">
+  <div class="hero-default relative flex items-end md:items-center min-h-[68svh] md:min-h-[82vh]">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div dir="ltr" class="relative max-w-6xl mx-auto w-full px-4 pb-14 md:pb-0">
+      <p class="eyebrow hero-line" style="--i:0">New Drop · 2026</p>
+      <h1 class="display hero-title hero-line mt-3" style="--i:1">G.A<br>Store</h1>
+      <p class="hero-line mt-5 max-w-md text-sm tracking-[.18em] uppercase text-stone" style="--i:2">Exclusive streetwear drop — limited edition</p>
+      <a href="#catalog" class="cta hero-line btn-spring mt-8" style="--i:3">Shop the drop <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<main id="catalog" class="max-w-6xl mx-auto px-4">
+  <div class="flex items-end justify-between pt-12 pb-2" dir="ltr"><h2 class="display text-4xl md:text-6xl reveal">The Drop</h2><span id="countLbl" class="eyebrow pb-1"></span></div>
+  <div id="cats" class="flex gap-2 overflow-x-auto no-scrollbar pt-5"></div>
+  <div id="grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 py-6"></div>
+  <p id="empty" class="hidden text-center text-stone py-16">لا توجد منتجات في هذا القسم حالياً.</p>
+</main>
+
+<section id="reviews" class="bg-soft border-t border-line">
+  <div class="max-w-6xl mx-auto px-4 py-14">
+    <h2 class="text-xl font-semibold mb-8">آراء العملاء</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div id="reviewList" class="md:col-span-2 grid sm:grid-cols-2 gap-4 content-start"></div>
+      <div class="bg-white p-5 self-start border border-line">
+        <h3 class="font-medium mb-4">شاركنا تجربتك</h3>
+        <input id="rName" maxlength="60" placeholder="اسمك" class="w-full border border-line px-3 py-2 mb-3 text-sm">
+        <div id="rStars" class="flex gap-1 text-2xl mb-3" role="radiogroup" aria-label="التقييم"></div>
+        <textarea id="rText" maxlength="500" rows="3" placeholder="اكتب رأيك" class="w-full border border-line px-3 py-2 mb-3 text-sm"></textarea>
+        <button id="rSend" class="w-full bg-ink text-white py-3 text-sm">إرسال التقييم</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center text-xs text-stone py-8 pb-24">© G.A Store</footer>
+
+<!-- تفاصيل المنتج + شريط الطلب الثابت -->
+<div id="detail" class="sheet fixed inset-0 z-[55] bg-white overflow-auto">
+  <button id="dClose" aria-label="إغلاق" class="fixed top-3 right-3 z-10 bg-white w-10 h-10 rounded-full shadow border border-line">✕</button>
+  <div class="max-w-4xl mx-auto md:grid md:grid-cols-2 md:gap-10 md:py-12">
+    <div id="dGallery"></div>
+    <div id="dBody" class="px-4 py-6 pb-32 md:pb-6"></div>
+  </div>
+  <div class="fixed bottom-0 inset-x-0 glass-bar border-t border-line p-3" style="padding-bottom:calc(.75rem + env(safe-area-inset-bottom))">
+    <div class="max-w-4xl mx-auto flex gap-2"><button id="dAdd" class="flex-1 border border-ink py-4 text-sm tracking-wide">أضف إلى العربة</button><button id="dOrder" class="flex-1 bg-ink text-white py-4 text-sm tracking-wide">طلب الآن</button></div>
+  </div>
+</div>
+
+<div id="cartOverlay" class="fixed inset-0 z-[62] bg-black/60"></div>
+<aside id="cartDrawer" class="drawer fixed inset-y-0 right-0 z-[63] w-[92%] max-w-sm flex flex-col text-sm" aria-label="عربة التسوق" aria-hidden="true">
+  <div class="flex items-center justify-between p-4 border-b border-line" style="padding-top:calc(1rem + env(safe-area-inset-top))">
+    <h3 class="font-medium text-base">عربة التسوق <span id="cartCount" class="text-stone text-sm"></span></h3>
+    <button id="cartClose" aria-label="إغلاق">✕</button>
+  </div>
+  <div id="cartBody" class="flex-1 overflow-auto p-4 space-y-4"></div>
+  <div id="cartFoot" class="hidden border-t border-line p-4 space-y-2" style="padding-bottom:calc(1rem + env(safe-area-inset-bottom))">
+    <div class="flex justify-between font-medium"><span>المجموع الفرعي</span><span id="cartSub">—</span></div>
+    <p class="text-xs text-stone">مصاريف الشحن بتتحسب مرة واحدة للطلب كله حسب المحافظة.</p>
+    <button id="cartCheckout" class="w-full bg-ink text-white py-3.5 tracking-wide">إتمام الطلب</button>
+  </div>
+</aside>
+
+<div id="checkoutModal" class="hidden fixed inset-0 z-[65] bg-black/60 flex items-end sm:items-center justify-center">
+  <form id="coForm" novalidate class="bg-white w-full max-w-md max-h-[94vh] overflow-auto p-5 text-sm" style="padding-bottom:calc(1.25rem + env(safe-area-inset-bottom))">
+    <div class="flex justify-between items-center mb-3"><h3 class="font-medium text-base">بيانات الشحن</h3><button type="button" id="coClose" aria-label="إغلاق">✕</button></div>
+    <div id="coSummary" class="bg-soft p-2 mb-4 space-y-2"></div>
+    <input type="text" id="coWebsite" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+
+    <label for="coName" class="block mb-1">الاسم بالكامل <span class="text-red-700">*</span></label>
+    <input id="coName" class="fld w-full border border-line px-3 py-2.5" autocomplete="name" maxlength="100" placeholder="الاسم ثلاثي">
+    <p class="err" data-err="coName"></p>
+
+    <label for="coPhone" class="block mb-1 mt-2">رقم التليفون <span class="text-red-700">*</span></label>
+    <input id="coPhone" type="tel" dir="ltr" inputmode="numeric" class="fld w-full border border-line px-3 py-2.5 text-right" autocomplete="tel" maxlength="11" placeholder="01XXXXXXXXX">
+    <p class="err" data-err="coPhone"></p>
+
+    <label for="coGov" class="block mb-1 mt-2">المحافظة <span class="text-red-700">*</span></label>
+    <select id="coGov" class="fld w-full border border-line px-3 py-2.5 bg-white"><option value="">اختار المحافظة</option><option value="القاهرة">القاهرة</option><option value="الجيزة">الجيزة</option><option value="الإسكندرية">الإسكندرية</option><option value="القليوبية">القليوبية</option><option value="الشرقية">الشرقية</option><option value="الدقهلية">الدقهلية</option><option value="البحيرة">البحيرة</option><option value="الغربية">الغربية</option><option value="المنوفية">المنوفية</option><option value="كفر الشيخ">كفر الشيخ</option><option value="دمياط">دمياط</option><option value="بورسعيد">بورسعيد</option><option value="الإسماعيلية">الإسماعيلية</option><option value="السويس">السويس</option><option value="الفيوم">الفيوم</option><option value="بني سويف">بني سويف</option><option value="المنيا">المنيا</option><option value="أسيوط">أسيوط</option><option value="سوهاج">سوهاج</option><option value="قنا">قنا</option><option value="الأقصر">الأقصر</option><option value="أسوان">أسوان</option><option value="البحر الأحمر">البحر الأحمر</option><option value="الوادي الجديد">الوادي الجديد</option><option value="مطروح">مطروح</option><option value="شمال سيناء">شمال سيناء</option><option value="جنوب سيناء">جنوب سيناء</option></select>
+    <p class="err" data-err="coGov"></p>
+
+    <label for="coAddr" class="block mb-1 mt-2">العنوان التفصيلي <span class="text-red-700">*</span></label>
+    <textarea id="coAddr" rows="3" maxlength="500" class="fld w-full border border-line px-3 py-2.5" autocomplete="street-address" placeholder="المنطقة / الشارع / رقم العمارة أو الشقة"></textarea>
+    <p class="err" data-err="coAddr"></p>
+
+    <div id="coTotals" class="mt-3 border border-line p-3 space-y-1.5">
+      <div class="flex justify-between"><span id="tSubLbl">مجموع المنتجات</span><span id="tSub">—</span></div>
+      <div class="flex justify-between"><span id="tShipLbl">مصاريف الشحن</span><span id="tShip">اختار المحافظة</span></div>
+      <div class="flex justify-between border-t border-line pt-2 mt-1 text-base font-bold"><span>الإجمالي النهائي المطلوب دفعه</span><span id="tTotal">—</span></div>
+    </div>
+
+    <p id="coMsg" class="err text-center mt-2"></p>
+    <div id="coCaptcha" class="mt-3 flex justify-center"></div>
+    <button id="coSubmit" class="w-full bg-ink text-white py-4 mt-2 tracking-wide">تأكيد الطلب عبر الواتساب</button>
+    <p class="text-xs text-stone text-center mt-3">هيتم فتح الواتساب مباشرة لإرسال تفاصيل طلبك</p>
+  </form>
+</div>
+
+<div id="adminBar" class="hidden fixed bottom-0 inset-x-0 z-40 bg-ink text-white flex items-center justify-between px-4 py-3 text-sm" style="padding-bottom:calc(.75rem + env(safe-area-inset-bottom))">
+  <span>وضع الإدارة</span>
+  <div class="flex gap-4"><button id="ordersBtn" class="border border-white/40 px-3 py-1.5">الطلبات</button><button id="shipBtn" class="border border-white/40 px-3 py-1.5">الشحن</button><button id="bannersBtn" class="border border-white/40 px-3 py-1.5">البانرات</button><button id="addProduct" class="bg-white text-ink px-4 py-1.5">+ إضافة منتج</button><button id="logout">خروج</button></div>
+</div>
+
+<div id="loginModal" class="hidden fixed inset-0 z-[60] bg-black/60 flex items-end sm:items-center justify-center">
+  <div class="bg-white w-full max-w-sm p-5">
+    <div class="flex justify-between mb-4"><h3 class="font-medium">دخول الإدارة</h3><button data-close aria-label="إغلاق">✕</button></div>
+    <input id="lEmail" type="email" dir="ltr" autocomplete="username" placeholder="البريد الإلكتروني" class="w-full border border-line px-3 py-2 mb-3 text-sm">
+    <input id="lPass" type="password" dir="ltr" autocomplete="current-password" placeholder="كلمة السر" class="w-full border border-line px-3 py-2 mb-3 text-sm">
+    <button id="lBtn" class="w-full bg-ink text-white py-3 text-sm">تسجيل الدخول</button>
+    <p id="lErr" class="text-sm text-red-700 mt-2"></p>
+  </div>
+</div>
+
+<div id="prodModal" class="hidden fixed inset-0 z-[60] bg-black/60 flex items-end sm:items-center justify-center">
+  <form id="pForm" class="bg-white w-full max-w-md max-h-[92vh] overflow-auto p-5 space-y-3 text-sm">
+    <div class="flex justify-between"><h3 id="pTitle" class="font-medium">إضافة منتج جديد</h3><button type="button" data-close aria-label="إغلاق">✕</button></div>
+    <input type="hidden" id="pId">
+    <input id="pName" required placeholder="اسم المنتج" class="w-full border border-line px-3 py-2">
+    <input id="pPrice" type="number" min="0" step="0.01" required placeholder="السعر" class="w-full border border-line px-3 py-2">
+    <div><p class="mb-1">المخزون لكل مقاس</p><div id="pStockBox" class="grid grid-cols-2 gap-2"></div></div>
+    <textarea id="pDesc" rows="2" placeholder="وصف (اختياري)" class="w-full border border-line px-3 py-2"></textarea>
+    <select id="pCat" required class="w-full border border-line px-3 py-2"><option value="">اختار القسم</option><option value="women">حريمي</option><option value="men">رجالي</option><option value="kids">أطفال</option></select>
+    <select id="pSeason" class="w-full border border-line px-3 py-2"><option value="summer">صيفي</option><option value="winter">شتوي</option></select>
+    <div id="pSizes" class="flex flex-wrap gap-x-4 gap-y-2">
+      <label class="flex gap-1 items-center"><input type="checkbox" value="S" checked>S</label>
+      <label class="flex gap-1 items-center"><input type="checkbox" value="M" checked>M</label>
+      <label class="flex gap-1 items-center"><input type="checkbox" value="L" checked>L</label>
+      <label class="flex gap-1 items-center"><input type="checkbox" value="XL" checked>XL</label>
+      <label class="flex gap-1 items-center"><input type="checkbox" value="2XL">XXL</label>
+      <label class="flex gap-1 items-center"><input type="checkbox" value="ONE">وان سايز 50–90</label>
+    </div>
+    <input id="pColors" placeholder="الألوان مفصولة بفاصلة: أسود, بيج" class="w-full border border-line px-3 py-2">
+    <p class="text-stone text-xs">الصور (الأولى هي الرئيسية — اضغط على أي صورة لجعلها الرئيسية)</p>
+    <div id="pExisting" class="flex flex-wrap gap-2"></div>
+    <input id="pImage" type="file" accept="image/*" multiple class="w-full border border-line px-3 py-2">
+    <label class="flex gap-2 items-center"><input id="pBest" type="checkbox">من الأكثر مبيعاً</label>
+    <button id="pSave" class="w-full bg-ink text-white py-3">حفظ المنتج</button>
+    <p id="pMsg" class="text-stone"></p>
+  </form>
+</div>
+
+<div id="bannerModal" class="hidden fixed inset-0 z-[60] bg-black/60 flex items-end sm:items-center justify-center">
+  <div class="bg-white w-full max-w-md max-h-[92vh] overflow-auto p-5 text-sm space-y-4">
+    <div class="flex justify-between"><h3 class="font-medium">إدارة البانرات</h3><button data-close aria-label="إغلاق">✕</button></div>
+    <div id="bList" class="space-y-2"></div>
+    <form id="bForm" class="space-y-3 border-t border-line pt-4">
+      <p class="font-medium">إضافة بانر جديد</p>
+      <input id="bImage" type="file" accept="image/*" required class="w-full border border-line px-3 py-2">
+      <input id="bTitle" maxlength="120" placeholder="النص الترويجي (اختياري) مثال: تخفيضات الشتاء 30%" class="w-full border border-line px-3 py-2">
+      <input id="bLink" dir="ltr" placeholder="رابط عند الضغط (اختياري) https://..." class="w-full border border-line px-3 py-2">
+      <input id="bOrder" type="number" placeholder="الترتيب (الأصغر يظهر أولاً)" class="w-full border border-line px-3 py-2">
+      <button id="bSave" class="w-full bg-ink text-white py-3">إضافة البانر</button>
+      <p id="bMsg" class="text-stone"></p>
+    </form>
+  </div>
+</div>
+
+<div id="ordersModal" class="hidden fixed inset-0 z-[60] bg-black/60 flex items-end sm:items-center justify-center">
+  <div class="bg-white w-full max-w-5xl max-h-[92vh] overflow-auto p-4 text-sm">
+    <div class="flex justify-between items-center mb-3"><h3 class="font-medium">الطلبات الواردة</h3><div class="flex gap-3 items-center"><button id="oClear" class="border border-red-300 text-red-700 px-3 py-1 text-xs">مسح السجل بالكامل</button><button id="oReload" class="border border-line px-3 py-1 text-xs">تحديث</button><button data-close aria-label="إغلاق">✕</button></div></div>
+    <p id="oMsg" class="text-stone mb-2"></p>
+    <div class="overflow-x-auto">
+      <table class="w-full min-w-[820px] text-right border-collapse">
+        <thead class="bg-soft text-xs"><tr>
+          <th class="p-2">رقم الطلب</th><th class="p-2">المنتج / المقاس</th><th class="p-2">بيانات العميل</th><th class="p-2">الحساب</th><th class="p-2">الحالة</th><th class="p-2">الإجراء</th>
+        </tr></thead>
+        <tbody id="oBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div id="shipModal" class="hidden fixed inset-0 z-[60] bg-black/60 flex items-end sm:items-center justify-center">
+  <div class="bg-white w-full max-w-md max-h-[92vh] overflow-auto p-5 text-sm space-y-4">
+    <div class="flex justify-between"><h3 class="font-medium">أسعار الشحن</h3><button data-close aria-label="إغلاق">✕</button></div>
+    <div>
+      <p class="font-medium mb-2">سعر الشحن لكل محافظة (ج.م)</p>
+      <div id="sList" class="space-y-1.5"></div>
+    </div>
+    <button id="sSave" type="button" class="w-full bg-ink text-white py-3">حفظ الكل</button>
+    <p id="sMsg" class="text-stone"></p>
+  </div>
+</div>
+
+<div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 bg-ink text-white text-sm px-4 py-2 opacity-0 pointer-events-none transition-opacity z-[80]"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/admin-inline.js"></script>
+</body>
+</html>
